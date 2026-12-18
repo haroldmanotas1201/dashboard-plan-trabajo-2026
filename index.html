@@ -1214,7 +1214,7 @@ body{
    AJUSTE V8 CODEX — L5 en resumen superior + histórico móvil
    Intervención controlada: no modifica Firebase, IDs críticos, cálculos ni estructura P.
    ───────────────────────────────────────────── */
-.lsm{grid-template-columns:repeat(5,minmax(0,1fr))!important;}
+.lsm{grid-template-columns:repeat(4,minmax(0,1fr))!important;}
 
 .lmi{min-width:0;}
 
@@ -1331,9 +1331,8 @@ Evita que el boton Administrar quede cortado en viewports de 390px y 375px.
   .hist-table tbody tr td:nth-child(2)::before{content:"Global";}
   .hist-table tbody tr td:nth-child(3)::before{content:"L1";}
   .hist-table tbody tr td:nth-child(4)::before{content:"L2";}
-  .hist-table tbody tr td:nth-child(5)::before{content:"L3";}
-  .hist-table tbody tr td:nth-child(6)::before{content:"L4";}
-  .hist-table tbody tr td:nth-child(7)::before{content:"L5";}
+  .hist-table tbody tr td:nth-child(5)::before{content:"L4";}
+  .hist-table tbody tr td:nth-child(6)::before{content:"L5";}
   .pct-badge{min-width:0!important;width:100%!important;padding:6px 5px!important;font-size:11px!important;}
 }
 
@@ -1660,7 +1659,7 @@ body{
 .wl-note{font-size:11px;color:var(--t2);font-weight:500;}
 .wl-bar{display:flex;height:14px;border-radius:999px;overflow:hidden;gap:2px;background:#EEF0EB;}
 .wl-bar span{display:block;height:100%;}
-.wl-items{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:14px;}
+.wl-items{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px;}
 .wl-item{display:flex;gap:9px;align-items:flex-start;}
 .wl-item i{width:10px;height:10px;border-radius:3px;flex-shrink:0;margin-top:3px;}
 .wl-name{font-size:11px;color:var(--negro);font-weight:600;line-height:1.3;}
@@ -1739,7 +1738,7 @@ body{
     <div><div class="htit">Plan de Trabajo 2026</div><div class="hsub">Coordinación Plataforma Q10 y Redes Sociales</div><div class="hname">Ps. Harold Manotas Diaz</div></div>
   </div>
   <div class="hdr-right">
-    <span class="bdg b1">5 L&iacute;neas &middot; 15 Indicadores</span>
+    <span class="bdg b1">4 L&iacute;neas &middot; 12 Indicadores</span>
     <span class="bdg b2" id="lu">Cargando...</span>
     <span class="bdg btn-pdf" onclick="generarPDF()" aria-label="Descargar reporte PDF">
       <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -1768,8 +1767,8 @@ body{
   <div class="hero-goldbar" aria-hidden="true"></div>
   <div class="kg">
     <div class="kc c1"><div class="kl">Avance global</div><div class="kv" id="kG"><div class="skeleton skeleton-kpi">&nbsp;</div></div><div class="ks">Plan 2026 · ponderado</div></div>
-    <div class="kc c2"><div class="kl">Actividades completadas</div><div class="kv" id="kA"><div class="skeleton skeleton-kpi">&nbsp;</div></div><div class="ks">De 73+ actividades</div></div>
-    <div class="kc c3"><div class="kl">Indicadores al 100%</div><div class="kv" id="kI"><div class="skeleton skeleton-kpi">&nbsp;</div></div><div class="ks">De 15 indicadores</div></div>
+    <div class="kc c2"><div class="kl">Actividades completadas</div><div class="kv" id="kA"><div class="skeleton skeleton-kpi">&nbsp;</div></div><div class="ks">De 68+ actividades</div></div>
+    <div class="kc c3"><div class="kl">Indicadores al 100%</div><div class="kv" id="kI"><div class="skeleton skeleton-kpi">&nbsp;</div></div><div class="ks">De 12 indicadores</div></div>
     <div class="kc c4"><div class="kl">Docentes capacitados</div><div class="kv" id="kD"><div class="skeleton skeleton-kpi">&nbsp;</div></div><div class="ks">De 70 vinculados</div></div>
   </div>
   <div class="gp">
@@ -1778,7 +1777,6 @@ body{
     <div class="lsm">
       <div class="lmi"><div class="lmh"><span class="lmt" style="background:rgba(55,138,221,.15);color:var(--l1l)">L1</span><span class="lmp" style="color:var(--l1)" id="mL1">0%</span></div><div class="lmb"><div class="lmf" id="bL1" style="width:0%;--pct-num:1;background:var(--l1)"></div></div><div class="lmn">Administraci&oacute;n Q10</div><div class="lmw" id="wL1"></div></div>
       <div class="lmi"><div class="lmh"><span class="lmt" style="background:rgba(155,143,232,.15);color:var(--l2l)">L2</span><span class="lmp" style="color:var(--l2)" id="mL2">0%</span></div><div class="lmb"><div class="lmf" id="bL2" style="width:0%;--pct-num:1;background:var(--l2)"></div></div><div class="lmn">P&aacute;gina web</div><div class="lmw" id="wL2"></div></div>
-      <div class="lmi"><div class="lmh"><span class="lmt" style="background:rgba(224,111,160,.15);color:var(--l3l)">L3</span><span class="lmp" style="color:var(--l3)" id="mL3">0%</span></div><div class="lmb"><div class="lmf" id="bL3" style="width:0%;--pct-num:1;background:var(--l3)"></div></div><div class="lmn">Redes sociales</div><div class="lmw" id="wL3"></div></div>
       <div class="lmi"><div class="lmh"><span class="lmt" style="background:rgba(232,164,74,.15);color:var(--l4l)">L4</span><span class="lmp" style="color:var(--l4)" id="mL4">0%</span></div><div class="lmb"><div class="lmf" id="bL4" style="width:0%;--pct-num:1;background:var(--l4)"></div></div><div class="lmn">Innovaci&oacute;n</div><div class="lmw" id="wL4"></div></div>
       <div class="lmi"><div class="lmh"><span class="lmt" style="background:transparent;color:#222222">L5</span><span class="lmp" style="color:#222222" id="mL5">0%</span></div><div class="lmb"><div class="lmf" id="bL5" style="width:0%;--pct-num:1;background:var(--gr)"></div></div><div class="lmn">Gesti&oacute;n administrativa</div><div class="lmw" id="wL5"></div></div>
     </div>
@@ -1812,13 +1810,12 @@ body{
               <th>Global</th>
               <th>L1</th>
               <th>L2</th>
-              <th>L3</th>
               <th>L4</th>
               <th>L5</th>
             </tr>
           </thead>
           <tbody id="histBody">
-            <tr><td colspan="7" class="hist-empty">Sin registros aún</td></tr>
+            <tr><td colspan="6" class="hist-empty">Sin registros aún</td></tr>
           </tbody>
         </table>
       </div>
@@ -1857,7 +1854,7 @@ import{getDatabase,ref,set,onValue}from"https://www.gstatic.com/firebasejs/10.12
 const app=initializeApp({apiKey:"AIzaSyARszmcVKa4weZ2vqC-n-czTqrqIS7Szms",authDomain:"plan-de-trabajo-2026-85031.firebaseapp.com",databaseURL:"https://plan-de-trabajo-2026-85031-default-rtdb.firebaseio.com",projectId:"plan-de-trabajo-2026-85031",storageBucket:"plan-de-trabajo-2026-85031.firebasestorage.app",messagingSenderId:"734264220874",appId:"1:734264220874:web:f950df15bf9b6565d46833"});
 const db=getDatabase(app);
 const P={
-L1:{pw:40,nm:"Administración integral de plataforma Q10",ob:"Garantizar el funcionamiento, actualización permanente y gestión académica completa",desc:"Garantizar que la plataforma Q10 opere al 100% de su capacidad institucional: estudiantes matriculados, docentes activos, cargas académicas asignadas y notas cargadas a tiempo. Es el núcleo tecnológico-académico de la coordinación.",c:"var(--l1)",bg:"var(--l1b)",lt:"var(--l1l)",tg:"L1",tb:"rgba(55,138,221,.15)",tf:"var(--l1l)",pr:"Prioridad crítica",
+L1:{pw:45,nm:"Administración integral de plataforma Q10",ob:"Garantizar el funcionamiento, actualización permanente y gestión académica completa",desc:"Garantizar que la plataforma Q10 opere al 100% de su capacidad institucional: estudiantes matriculados, docentes activos, cargas académicas asignadas y notas cargadas a tiempo. Es el núcleo tecnológico-académico de la coordinación.",c:"var(--l1)",bg:"var(--l1b)",lt:"var(--l1l)",tg:"L1",tb:"rgba(55,138,221,.15)",tf:"var(--l1l)",pr:"Prioridad crítica",
 i:[
 {id:"I01",cd:"IND-01",nm:"Cobertura de matrícula en Q10",fm:"(Estudiantes Q10/Total matriculados)×100",mt:"Meta: 100% · Mensual",a:[{id:"a01",t:"Creación y actualización de estudiantes nuevos y antiguos",w:5},{id:"a02",t:"Verificación y gestión de matrículas académicas",w:5},{id:"a03",t:"Depuración de estudiantes retirados y trasladados",w:5},{id:"a70",t:"Crear año lectivo 2026 en el sistema",w:5},{id:"a71",t:"Crear los parámetros generales de áreas y asignaturas según plan académico vigente",w:5},{id:"a72",t:"Crear la nueva jornada Tarde en los parámetros del sistema",w:5},{id:"a73",t:"Crear los parámetros de los grupos según jornada y grado en el sistema Q10",w:5},{id:"a74",t:"Crear los parámetros de calendarios académicos en los 4 periodos del año según la planeación",w:5},{id:"a75",t:"Parametrizar los pesos de las asignaturas de todo el pensum académico en cada grado",w:5},{id:"a76",t:"Crear los indicadores de desempeño en cada asignatura",w:5},{id:"a77",t:"Crear los parámetros de tipos de aprendizajes",w:5},{id:"a78",t:"Parametrizar certificaciones y constancias",w:5},{id:"a79",t:"Parametrizar los aspectos específicos para los reportes de boletines",w:5},{id:"a80",t:"Actualizar la base de datos de familiares de estudiantes y contactos de emergencias",w:5},{id:"a81",t:"Dar soporte a inconsistencias reportadas por los docentes y coordinaciones mes de Junio",w:5},{id:"a82",t:"Dar soporte a inconsistencias reportadas por los docentes y coordinaciones mes de Julio",w:5},{id:"a83",t:"Dar soporte a inconsistencias reportadas por los docentes y coordinaciones mes de Agosto",w:5},{id:"a84",t:"Dar soporte a inconsistencias reportadas por los docentes y coordinaciones mes de Septiembre",w:5},{id:"a85",t:"Dar soporte a inconsistencias reportadas por los docentes y coordinaciones mes de Octubre",w:5},{id:"a86",t:"Dar soporte a inconsistencias reportadas por los docentes y coordinaciones mes de Noviembre",w:5}]},
 {id:"I02",cd:"IND-02",nm:"Cobertura docente activa",fm:"(Docentes activos/Total docentes)×100",mt:"Meta: 100% · Mensual",a:[{id:"a04",t:"Creación y actualización de docentes y administrativos",w:40},{id:"a05",t:"Asignación de cargas académicas y períodos",w:35},{id:"a06",t:"Creación de cursos, grupos y asignaturas",w:25}]},
@@ -1873,20 +1870,14 @@ i:[
 {id:"I10",cd:"IND-09",nm:"Estado operativo del sitio web",fm:"Binario: 1=activo / 0=inactivo",mt:"Meta: activo antes 31 ago 2026",a:[{id:"a23",t:"Definición de objetivos y audiencia",w:4},{id:"a24",t:"Investigación de referentes visuales",w:3},{id:"a25",t:"Creación de wireframes",w:4},{id:"a26",t:"Diseño de mockups visuales",w:4},{id:"a27",t:"Configuración del servidor/hosting",w:4},{id:"a28",t:"Configuración certificado SSL",w:3},{id:"a29",t:"Configuración correos institucionales",w:3},{id:"a30",t:"Desarrollo estructura HTML base y responsive",w:4},{id:"a31",t:"Desarrollo menú de navegación",w:2},{id:"a32",t:"Desarrollo página de inicio",w:4},{id:"a33",t:"Desarrollo sección Quiénes somos",w:3},{id:"a34",t:"Desarrollo sección Estudiantes",w:3},{id:"a35",t:"Desarrollo sección Padres de familia",w:3},{id:"a36",t:"Desarrollo sección Docentes",w:3},{id:"a37",t:"Desarrollo sección Noticias y eventos",w:3},{id:"a38",t:"Desarrollo sección Documentos institucionales",w:3},{id:"a39",t:"Desarrollo formularios de contacto",w:4},{id:"a40",t:"Integración de redes sociales",w:3},{id:"a41",t:"Redacción de textos institucionales",w:5},{id:"a42",t:"Recopilación y optimización de imágenes",w:4},{id:"a43",t:"Publicación manual de convivencia",w:4},{id:"a44",t:"Publicación de circulares y comunicados",w:4},{id:"a45",t:"Carga de información directivos y docentes",w:3},{id:"a46",t:"Pruebas en diferentes navegadores",w:3},{id:"a47",t:"Pruebas de velocidad y optimización",w:3},{id:"a48",t:"Revisión de accesibilidad web básica",w:3},{id:"a49",t:"Lanzamiento oficial del sitio",w:4},{id:"a50",t:"Configuración Google Analytics",w:2},{id:"a51",t:"Actualización semanal de contenidos",w:2},{id:"a52",t:"Monitoreo mensual de visitas",w:2},{id:"a53",t:"Actualizaciones de seguridad periódicas",w:1}]},
 {id:"I11",cd:"IND-10",nm:"Frecuencia de actualización de contenidos",fm:"(Semanas con actualización/Total)×100",mt:"Meta: 100% semanal",a:[{id:"a54",t:"Publicación de noticias, eventos y comunicados",w:30},{id:"a55",t:"Creación de secciones por actor",w:25},{id:"a56",t:"Publicación manual de convivencia y circulares",w:20},{id:"a57",t:"Integración con formularios institucionales",w:15},{id:"a58",t:"Optimización para dispositivos móviles",w:10}]},
 ]},
-L3:{pw:5,nm:"Comunicación digital y redes sociales",ob:"Posicionar la imagen institucional mediante estrategias de comunicación digital",desc:"Posicionar la imagen del colegio en Facebook e Instagram mediante publicaciones constantes, cobertura de eventos y campañas de matrícula, fortaleciendo el vínculo digital con estudiantes, familias y la comunidad educativa.",c:"var(--l3)",bg:"var(--l3b)",lt:"var(--l3l)",tg:"L3",tb:"rgba(224,111,160,.15)",tf:"var(--l3l)",pr:"Continua",
-i:[
-{id:"I13",cd:"IND-11",nm:"Frecuencia de publicación",fm:"(Publicaciones realizadas/Planificadas)×100",mt:"Meta: mínimo 4/semana",a:[{id:"a59",t:"Administración de Facebook, Instagram y TikTok",w:100}]},
-{id:"I14",cd:"IND-12",nm:"Crecimiento de seguidores",fm:"(Seguidores actual-Anterior)/Anterior×100",mt:"Meta: crecimiento positivo mensual",a:[{id:"a60",t:"Producción y diseño de piezas gráficas institucionales",w:50},{id:"a61",t:"Publicación de logros académicos, deportivos y culturales",w:50}]},
-{id:"I15",cd:"IND-13",nm:"Tasa de interacción (engagement)",fm:"(Likes+Comentarios+Compartidos)/Alcance×100",mt:"Meta: tasa creciente mes a mes",a:[{id:"a62",t:"Cobertura digital de eventos institucionales",w:50},{id:"a63",t:"Campañas de matrícula y permanencia escolar",w:50}]}
-]},
 L4:{pw:20,nm:"Desarrollo tecnológico e innovación",ob:"Gestionar el portafolio de proyectos de innovación que optimizan los procesos institucionales",desc:"Portafolio de proyectos de innovación tecnológica del año: cada proyecto se registra con su propósito, planeación y fases (diagnóstico, diseño, desarrollo, pruebas e implementación). El avance de la línea es el promedio del avance de sus proyectos.",c:"var(--l4)",bg:"var(--l4b)",lt:"var(--l4l)",tg:"L4",tb:"rgba(232,164,74,.15)",tf:"var(--l4l)",pr:"Portafolio de proyectos",
 i:[
-{id:"I20",cd:"IND-14",nm:"Avance del portafolio de proyectos de innovación",fm:"Promedio del avance por fases de los proyectos registrados",mt:"Meta: proyectos del año implementados",tp:"portfolio",a:[]}
+{id:"I20",cd:"IND-11",nm:"Avance del portafolio de proyectos de innovación",fm:"Promedio del avance por fases de los proyectos registrados",mt:"Meta: proyectos del año implementados",tp:"portfolio",a:[]}
 ]}
 ,
 L5:{pw:20,nm:"Apoyo y gestión administrativa",ob:"Documentar y dar seguimiento a tareas complementarias no previstas en el plan original",desc:"Registrar y dar seguimiento a las tareas complementarias que surgen en el ejercicio diario de la coordinación — actividades no previstas en el plan original pero que demandan tiempo y gestión — garantizando trazabilidad y cumplimiento.",c:"var(--gr)",bg:"#0D2E16",lt:"#7EE787",tg:"L5",tb:"rgba(63,185,80,.15)",tf:"#7EE787",pr:"Gestión continua",
 i:[
-{id:"I19",cd:"IND-15",nm:"Cumplimiento de tareas complementarias",fm:"(Tareas completadas/Tareas asignadas)×100",mt:"Meta: 100% de tareas registradas",a:[]}
+{id:"I19",cd:"IND-12",nm:"Cumplimiento de tareas complementarias",fm:"(Tareas completadas/Tareas asignadas)×100",mt:"Meta: 100% de tareas registradas",a:[]}
 ]}
 };
 let S={};
@@ -2140,7 +2131,7 @@ function render(){
   let i1=0;Object.values(P).forEach(l=>l.i.forEach(x=>{if(x.tp!=="result"&&calcInd(x)>=100)i1++;}));
   document.getElementById("kI").textContent=i1;
   document.getElementById("kD").textContent=S["I03_c"]||0;
-  ["L1","L2","L3","L4","L5"].forEach(lid=>{const p=calcLinea(lid);const pct=document.getElementById("mL"+lid[1]);const bar=document.getElementById("bL"+lid[1]);if(pct){pct.textContent=p.toFixed(0)+"%";pct.style.color="#222222";}applyProgressBar(bar,p);const wl=document.getElementById("wL"+lid[1]);if(wl)wl.innerHTML=`Peso <b>${P[lid].pw}%</b> · aporta ${(p*P[lid].pw/100).toFixed(1)} pts`;});
+  ["L1","L2","L4","L5"].forEach(lid=>{const p=calcLinea(lid);const pct=document.getElementById("mL"+lid[1]);const bar=document.getElementById("bL"+lid[1]);if(pct){pct.textContent=p.toFixed(0)+"%";pct.style.color="#222222";}applyProgressBar(bar,p);const wl=document.getElementById("wL"+lid[1]);if(wl)wl.innerHTML=`Peso <b>${P[lid].pw}%</b> · aporta ${(p*P[lid].pw/100).toFixed(1)} pts`;});
   renderWeightLegend();
   const now=new Date();document.getElementById("lu").textContent="Act. "+now.toLocaleDateString("es-CO",{day:"2-digit",month:"short"});
   renderLineas();
@@ -2264,10 +2255,9 @@ async function saveHist(){
     g:parseFloat(calcGlobal().toFixed(1)),
     l1:parseFloat(calcLinea("L1").toFixed(1)),
     l2:parseFloat(calcLinea("L2").toFixed(1)),
-    l3:parseFloat(calcLinea("L3").toFixed(1)),
     l4:parseFloat(calcLinea("L4").toFixed(1)),
     l5:parseFloat(calcLinea("L5").toFixed(1)),
-    v:2 // estructura 2026-10: pesos por línea, L4 portafolio
+    v:3 // estructura 2026-10: pesos por línea, L4 portafolio
   };
   await set(ref(db,"plan2026/hist/"+key),entry);
 }
@@ -2316,8 +2306,7 @@ function histLiveRow(){
       <td class="pct"><span class="pct-badge pct-global">${f(calcGlobal())}</span></td>
       <td class="pct"><span class="pct-badge pct-l1">${f(calcLinea("L1"))}</span></td>
       <td class="pct"><span class="pct-badge pct-l2">${f(calcLinea("L2"))}</span></td>
-      <td class="pct"><span class="pct-badge pct-l3">${f(calcLinea("L3"))}</span></td>
-      <td class="pct"><span class="pct-badge pct-l4">${f(calcLinea("L4"))}</span></td>
+            <td class="pct"><span class="pct-badge pct-l4">${f(calcLinea("L4"))}</span></td>
       <td class="pct"><span class="pct-badge pct-l5">${f(calcLinea("L5"))}</span></td>
     </tr>`;
 }
@@ -2325,7 +2314,7 @@ function renderHist(records){
   _histRecords=records||[];
   const tbody=document.getElementById("histBody");
   if(!records||records.length===0){
-    tbody.innerHTML=histLiveRow()+'<tr><td colspan="7" class="hist-empty">Sin registros aún</td></tr>';
+    tbody.innerHTML=histLiveRow()+'<tr><td colspan="6" class="hist-empty">Sin registros aún</td></tr>';
     renderHistChart();
     return;
   }
@@ -2334,7 +2323,7 @@ function renderHist(records){
   // Limitar tabla a ultimos 20
   const filtered=filterRecords(records);
   if(!filtered.length){
-    tbody.innerHTML=histLiveRow()+`<tr><td colspan="7" class="hist-empty">Sin registros para el período seleccionado</td></tr>`;
+    tbody.innerHTML=histLiveRow()+`<tr><td colspan="6" class="hist-empty">Sin registros para el período seleccionado</td></tr>`;
     renderHistChart();
     return;
   }
@@ -2346,11 +2335,10 @@ function renderHist(records){
     const fecha=d.toLocaleDateString("es-CO",{day:"2-digit",month:"short",year:"2-digit"});
     const hora=d.toLocaleTimeString("es-CO",{hour:"2-digit",minute:"2-digit"});
     return`<tr>
-      <td class="fecha"><span class="hist-date-main">${fecha}</span><span class="hist-date-sub">${hora}${r.v>=2?"":" · estructura anterior"}</span></td>
+      <td class="fecha"><span class="hist-date-main">${fecha}</span><span class="hist-date-sub">${hora}${r.v>=3?"":" · estructura anterior"}</span></td>
       <td class="pct"><span class="pct-badge pct-global">${r.g}%</span></td>
       <td class="pct"><span class="pct-badge pct-l1">${r.l1}%</span></td>
       <td class="pct"><span class="pct-badge pct-l2">${r.l2}%</span></td>
-      <td class="pct"><span class="pct-badge pct-l3">${r.l3}%</span></td>
       <td class="pct"><span class="pct-badge pct-l4">${r.l4}%</span></td>
       <td class="pct"><span class="pct-badge pct-l5">${r.l5!==undefined?r.l5+"%":"-"}</span></td>
     </tr>`;
@@ -2362,8 +2350,8 @@ function renderHistChart(){
   // Chart tipo timeline mensual: eje inferior Junio-Diciembre, barra hasta el mes del último corte y porcentaje como etiqueta.
   const baseDate=new Date();
   const currentMonthPos=monthPosFromDate(baseDate);
-  const labels=["Global","L1 · Q10","L2 · Página web","L3 · Redes sociales","L4 · Innovación","L5 · Gestión admin"];
-  const percentages=[calcGlobal(),calcLinea("L1"),calcLinea("L2"),calcLinea("L3"),calcLinea("L4"),calcLinea("L5")].map(v=>Number((Number(v)||0).toFixed(1)));
+  const labels=["Global","L1 · Q10","L2 · Página web","L4 · Innovación","L5 · Gestión admin"];
+  const percentages=[calcGlobal(),calcLinea("L1"),calcLinea("L2"),calcLinea("L4"),calcLinea("L5")].map(v=>Number((Number(v)||0).toFixed(1)));
   const ctx=document.getElementById("histChart").getContext("2d");
   const gradientForChart=(chart)=>{
     const {ctx,chartArea}=chart;
